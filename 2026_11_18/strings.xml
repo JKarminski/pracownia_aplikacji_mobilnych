@@ -2,11 +2,18 @@
     <string name="app_name">2026_11_18</string>
     <string name="Imie">Imie</string>
     <string name="Nazwisko">Nazwisko</string>
-    <string name="Stanowisko">Stanowisko</string>
+    <string name="StanowiskoStr">Stanowisko</string>
     <string name="IleZnakow">Ile znakow?</string>
     <string name="WielkoscLiter">Male i wielkie litery</string>
     <string name="Cyfry">Cyfry</string>
     <string name="ZnakiSpecjalne">Znaki specjalne</string>
     <string name="GenerujHaslo">Generuj haslo</string>
     <string name="Zatwierdz">Zatwierdz</string>
+    <string name="Haslo">Haslo:</string>
+    <string-array name="StanowiskoArray">
+        <item>Kierownik</item>
+        <item>Starszy programista</item>
+        <item>Młodszy programista</item>
+        <item>Tester</item>
+    </string-array>
 </resources>
