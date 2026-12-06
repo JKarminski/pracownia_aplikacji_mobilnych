@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">2026_25_11</string>
+    <string name="RodzajPrzesylki">Rodzaj Przesylki</string>
+    <string name="Pocztowka">Pocztowka</string>
+    <string name="List">List</string>
+    <string name="Paczka">Paczka</string>
+    <string name="SprawdzCene">Sprawdz Cene</string>
+    <string name="Cena">Cena 1.5zl</string>
+    <string name="UlicaNrDomu">Ulica i Numer Domu</string>
+    <string name="KodPocztowy">Kod Pocztowy</string>
+    <string name="Miasto">Miasto</string>
+    <string name="Zatwierdz">Zatwierdz</string>
+</resources>
